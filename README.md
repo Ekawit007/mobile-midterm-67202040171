@@ -8,4 +8,4 @@
 
 ## ลิงก์ส่งงาน
 - **Figma (Wireframe & Mockup):** [วางลิงก์ Figma ที่นี่]
-- **Website (Vercel):** [วางลิงก์เว็บ Vercel หลัง Deploy เสร็จ]
+- **Website (Vercel):** https://mobile-midterm-67202040171.vercel.app
